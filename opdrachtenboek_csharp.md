@@ -2,7 +2,17 @@
 
 *So you want to be a programmer* 
 
-![https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```csharp
+using System;
+
+Console.WriteLine("Welkom bij C#!");
+
+string[] onderwerpen = { "Variabelen", "Loops", "OOP", "Rogue" };
+foreach (string onderwerp in onderwerpen)
+{
+    Console.WriteLine($"-> {onderwerp}");
+}
+```
 
 # Inhoudsopgave
 

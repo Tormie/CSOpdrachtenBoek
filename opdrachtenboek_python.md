@@ -2,7 +2,13 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```python
+stappen: list[str] = ["Variabelen", "Loops", "OOP", "Rogue"]
+
+print("Welkom bij Python!")
+for stap in stappen:
+    print(f"-> {stap}")
+```
 
 # Inhoudsopgave
 - [Vooraf](#vooraf)

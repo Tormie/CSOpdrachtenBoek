@@ -2,8 +2,6 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
-
 Welkom in deze repository met opdrachtenboeken voor beginnende en gevorderde programmeurs en webdevelopers. Elk opdrachtenboek behandelt de basisprincipes, verdiepende onderwerpen en uitdagende eindprojecten in een specifieke taal of technologie.
 
 ## Beschikbare opdrachtenboeken

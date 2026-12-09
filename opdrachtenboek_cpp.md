@@ -2,7 +2,20 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```cpp
+#include <iostream>
+#include <vector>
+#include <string>
+
+int main() {
+    std::vector<std::string> stappen = {"Variabelen", "Loops", "OOP", "Rogue"};
+    std::cout << "Welkom bij C++!\n";
+    for (const auto& stap : stappen) {
+        std::cout << "-> " << stap << '\n';
+    }
+    return 0;
+}
+```
 
 # Inhoudsopgave
 - [Vooraf](#vooraf)

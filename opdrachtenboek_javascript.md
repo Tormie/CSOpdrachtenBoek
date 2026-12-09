@@ -2,7 +2,14 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```javascript
+const stappen = ["Variabelen", "Loops", "OOP", "Rogue"];
+
+console.log("Welkom bij JavaScript!");
+for (const stap of stappen) {
+    console.log(`-> ${stap}`);
+}
+```
 
 # Inhoudsopgave
 - [Vooraf](#vooraf)

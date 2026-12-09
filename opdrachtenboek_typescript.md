@@ -2,7 +2,18 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```typescript
+const stappen: string[] = ["Variabelen", "Loops", "OOP", "Rogue"];
+
+function toonStart(onderwerpen: string[]): void {
+    console.log("Welkom bij TypeScript!");
+    for (const onderwerp of onderwerpen) {
+        console.log(`-> ${onderwerp}`);
+    }
+}
+
+toonStart(stappen);
+```
 
 # Inhoudsopgave
 - [Vooraf](#vooraf)

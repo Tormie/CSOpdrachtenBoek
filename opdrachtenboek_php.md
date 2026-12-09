@@ -2,7 +2,16 @@
 
 *So you want to be a programmer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```php
+<?php
+
+$stappen = ['Variabelen', 'Loops', 'OOP', 'Rogue'];
+
+echo "Welkom bij PHP!" . PHP_EOL;
+foreach ($stappen as $stap) {
+    echo "-> {$stap}" . PHP_EOL;
+}
+```
 
 # Inhoudsopgave
 - [Vooraf](#vooraf)

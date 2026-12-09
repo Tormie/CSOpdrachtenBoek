@@ -2,7 +2,21 @@
 
 *So you want to be a web developer*
 
-![Code](https://github.com/Tormie/CSOpdrachtenBoek/blob/main/Code.png)
+```html
+<section class="welkom-kaart">
+    <h2>Welkom bij HTML &amp; CSS!</h2>
+    <p>Van je eerste tag tot een volledig responsive website.</p>
+</section>
+```
+
+```css
+.welkom-kaart {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+}
+```
 
 # Inhoudsopgave
 - [Opdrachtenboek HTML \& CSS SDG](#opdrachtenboek-html--css-sdg)
