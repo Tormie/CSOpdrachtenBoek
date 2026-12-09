@@ -2,7 +2,7 @@
 
 *So you want to be a programmer*
 
-Welkom in deze repository met opdrachtenboeken voor beginnende en gevorderde programmeurs en webdevelopers. Elk opdrachtenboek behandelt de basisprincipes, verdiepende onderwerpen en uitdagende eindprojecten in een specifieke taal of technologie.
+Deze boeken bevatten oefen- en herhaalopdrachten voor leerlingen die de basis van programmeren of webdevelopment al hebben gehad. Kies een thema dat je wilt oefenen of volg de selectie van je docent. De challenges zijn keuzeprojecten waarin je meerdere thema’s combineert.
 
 ## Beschikbare opdrachtenboeken
 
@@ -17,7 +17,8 @@ Welkom in deze repository met opdrachtenboeken voor beginnende en gevorderde pro
 | **HTML & CSS** | [opdrachtenboek_html_css.md](opdrachtenboek_html_css.md) | Een iteratief opdrachtenboek voor webdevelopment waarin je doorlopend aan één website werkt. Behandelt elementen, attributen, kleuren, selectors (`:nth-child`, `::before`/`::after`, `+`, `~`), Flexbox, positionering, tabellen, forms en responsive design. |
 
 ## Algemene werkwijze
-* Kies het opdrachtenboek van de taal waarmee je aan de slag gaat.
+* Kies het opdrachtenboek en het thema dat je wilt oefenen. Bij vergelijkbare opdrachten binnen één thema kun je een variant kiezen, tenzij je docent een selectie heeft opgegeven.
+* In de programmeerboeken kun je per thema instappen. Het HTML/CSS-boek bouwt stap voor stap aan één website. Gebruik bij een later thema je bestaande website of maak eerst de onderdelen waarnaar de opdracht verwijst.
 * Maak een eigen GitHub repository aan (of werk volgens de instructies van je docent) en commit regelmatig je voortgang.
 * Geef in je code met commentaar aan bij welke opdracht de code hoort.
 * Opdrachten met een `*` of `**` zijn extra uitdagend.
