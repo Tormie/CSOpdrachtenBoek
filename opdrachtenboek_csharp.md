@@ -47,7 +47,6 @@ Dit boek is bedoeld om per thema te oefenen na de reguliere leerroute. Gebruik d
 * Maak een github repository en deel deze met je docent.
 * Geef doormiddel van commentaar aan bij welke opdracht het stukje code hoort.
 * Commit aan het eind van je lesdag/uur al je changes zodat ik ze kan nakijken en eventueel feedback geven.
-* Zorg ervoor dat je de gehele projectmap gezipt inlevert.
 * Opdrachten met een * of ** zijn extra uitdagend.
 
 Gebruik binnen je repository een apart uitvoerbaar bestand of project per opdracht of per reeks die op elkaar voortbouwt. Zet experimenten met opzettelijke compileer- of uitvoerfouten apart, zodat je andere opdrachten kunt blijven uitvoeren.

@@ -51,7 +51,6 @@ Dit boek is bedoeld als oefenbundel voor leerlingen die de basis van HTML en CSS
   * In HTML: `<!-- Opdracht 12 -->`
   * In CSS: `/* Opdracht 28 */`
 * Commit aan het eind van je lesdag/uur al je changes zodat ik ze kan nakijken en eventueel feedback geven.
-* Zorg ervoor dat je de gehele projectmap gezipt inlevert (of via GitHub, afhankelijk van de instructie).
 * Opdrachten met een `*` of `**` zijn extra uitdagend.
 
 # Cheat Sheet
